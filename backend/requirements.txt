@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+pandas
+fuzzywuzzy
+python-Levenshtein
+google-generativeai
+python-multipart
